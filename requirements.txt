@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+streamlit
+plotly
+geopandas
+folium
+streamlit-folium
+pydeck
+matplotlib
+seaborn
+python-dotenv

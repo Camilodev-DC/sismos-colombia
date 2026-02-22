@@ -1,0 +1,5 @@
+.antigravity/
+venv/
+__pycache__/
+*.csv
+*.ipynb_checkpoints/
